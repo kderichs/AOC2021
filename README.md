@@ -1,4 +1,4 @@
-# AOC2021
-Advent of Code 2021
+# AOC
+Advent of Code
 
-Me trying to solve AOC 2021 in Pharo Smalltalk
+Me trying to solve AOC in Pharo Smalltalk
